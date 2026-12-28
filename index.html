@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbor Roast — Fresh coffee, delivered</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#">Harbor Roast</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#coffees">Coffees</a>
+      <a href="#how">How it works</a>
+      <a href="#signup">Subscribe</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Coffee roasted on Monday, at your door by Thursday</h1>
+      <p>Small batches, three origins, no long weeks on a shelf.</p>
+      <a class="btn" href="#coffees">See this week’s coffees</a>
+    </section>
+
+    <section id="coffees">
+      <h2>This week’s coffees</h2>
+      <div class="grid">
+        <article style="--tone:#c9772b"><h3>Ethiopia</h3><p>Peach and jasmine. Light roast.</p><strong>£9</strong></article>
+        <article style="--tone:#8a4a25"><h3>Colombia</h3><p>Caramel and red apple. Medium roast.</p><strong>£8</strong></article>
+        <article style="--tone:#3f2418"><h3>Sumatra</h3><p>Dark chocolate and cedar. Dark roast.</p><strong>£8</strong></article>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>How it works</h2>
+      <ol>
+        <li>Pick a coffee and how often you want it.</li>
+        <li>We roast your bag on Monday.</li>
+        <li>It arrives by Thursday. Pause any time.</li>
+      </ol>
+    </section>
+
+    <section id="signup">
+      <h2>Get the weekly roast list</h2>
+      <form id="form" novalidate>
+        <label for="email">Email address</label>
+        <div class="row">
+          <input id="email" type="email" placeholder="you@example.com" required>
+          <button class="btn" type="submit">Subscribe</button>
+        </div>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>Demo project. Harbor Roast is not a real shop.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
